@@ -8,3 +8,4 @@ It holds no product code.
 - Answer in short sentences, in English.
 - Never change files outside this repository.
 - Ask before running any command that writes.
+- Prefer the invoice id over the customer name when looking up invoices.
